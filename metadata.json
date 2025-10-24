@@ -1,0 +1,7 @@
+{
+  "name": "aaru.ai — Your AI Friend",
+  "description": "An AI assistant you can chat with using text or voice. It can answer questions, write code, and generate downloadable files. It understands and responds in both Hindi and English.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
